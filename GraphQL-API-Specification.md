@@ -1,14 +1,14 @@
 Ref: https://github.com/unknowntpo/courses_manager/issues/11
 
-## GraphQL API Specification
+# GraphQL API Specification
 
 🚧  TODO: finish the spec
 
-### Mutation:CourseCreate
+## Mutation:CourseCreate
 
-#### User Input:
+### User Input:
 
-mutation:
+- mutation:
 
 ```
 mutation courseCreate($input: CourseCreateInput!) {
