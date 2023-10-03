@@ -34,7 +34,7 @@ mutation courseCreate($input: CourseCreateInput!) {
  }
 ```
 
-variables:
+- variables:
 
 ```
 {
@@ -66,6 +66,7 @@ variables:
 ```
 
 Expected response:
+- When 
 - The invalid field will be shown.
 - If error is inside an array, then `_index` will be noted to helper user debug the input.
 
@@ -315,3 +316,4 @@ Result:
   }
 }
 ```
+***
